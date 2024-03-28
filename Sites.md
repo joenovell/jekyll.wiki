@@ -647,7 +647,7 @@ Personal website using So Simple Theme.
 * [Jeffrey’s Ruminations](http://www.jeffreyrandow.org) ([source](https://github.com/jeffreycentex/jeffreycentex.github.io)) – Personal Blog based on modified Bootstrap forked from Jordan Thornquist’s theme
 * [Yousef Raffa’s Personal Blog](http://yraffah.com) ([source](https://github.com/yraffah/yraffah.github.io)) – A personal blog on entrepreneurship, photography, web, and running in Saudi Arabia.
 * [Maxwell Bernstein’s personal website](http://bernsteinbear.com) ([source](https://github.com/tekknolagi/tekknolagi.github.com)) – A personal website and blog on programming, photography, and my personal projects.
-* [CodeInventory](http://codeinventory.com/) ([source](https://github.com/codeinventory/codeinventory.github.io)) – A technical blog about programming i did, stuck and resolved problems, by [Amey Jadiye](https://github.com/ameyjadiye)
+* [CodeInventory](http://codeinventory.com/) ([source](https://github.com/codeinventory/codeinventory.github.io)) – The new age tech (AI, ML, Bigdata, IoT) service and products provider site built in jekyll.
 * [TB Hartman’s personal website](http://tbhartman.org/) ([source](https://github.com/tbhartman/tbhartman.org)) - A website which will one day serve as my professional landing page.
 * [TMCharly](http://tmcharly.github.io/) ([source](https://github.com/tmcharly/tmcharly.github.io)) – Personal’s blog of TMCharly with foundation.
 * [9in9 Blog](http://fauzieuy.github.io/) ([source](https://github.com/fauzieuy/fauzieuy.github.com)) – Personal Blog
